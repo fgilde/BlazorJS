@@ -5,7 +5,9 @@ runs:
   steps:
     - uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: |
+          10.0.x
+          11.0.x
     - name: Restore pinned CLI
       shell: bash
       working-directory: ${{ github.workspace }}
